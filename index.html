@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Virtual Camera Selector</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="overlay">
+    <div class="panel">
+      <!-- Tabs -->
+      <div class="tabs">
+        <button class="tab active">All</button>
+        <button class="tab">Recommended</button>
+        <button class="tab">Saved</button>
+      </div>
+
+      <!-- Current Setup Display -->
+      <div class="current-setup">
+        <div class="setup-icon">
+          <img src="images/red-v-raptor.webp" alt="" id="currentSetupImg">
+        </div>
+        <div class="setup-focal" id="currentFocal">50</div>
+      </div>
+
+      <!-- 4 Scrollable Selectors -->
+      <div class="selector-section">
+        <div class="selector-label">CAMERA</div>
+        <div class="scroll-track" id="cameraTrack">
+          <!-- items injected by JS -->
+        </div>
+      </div>
+
+      <div class="selector-section">
+        <div class="selector-label">LENS</div>
+        <div class="scroll-track" id="lensTrack">
+        </div>
+      </div>
+
+      <div class="selector-section">
+        <div class="selector-label">FOCAL LENGTH</div>
+        <div class="scroll-track" id="focalTrack">
+        </div>
+      </div>
+
+      <div class="selector-section">
+        <div class="selector-label">APERTURE</div>
+        <div class="scroll-track" id="apertureTrack">
+        </div>
+      </div>
+
+      <!-- Save Button -->
+      <button class="save-btn">+ Save setup</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
